@@ -1,0 +1,6 @@
+# Decompilation toolchain (versions verified together)
+splat64[mips]==0.50.1
+spimdisasm==1.43.0
+# tests only
+pycdlib==1.23.0
+pytest==9.2.0
